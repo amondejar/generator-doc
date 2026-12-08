@@ -31,11 +31,9 @@ Solo se envían los ficheros del primer nivel. La carpeta `resultados\` y los `.
   C:\generator-doc\enviar.ps1 C:\pruebas\ut02
   C:\generator-doc\enviar.ps1 C:\pruebas\ut02 -Plantilla lmsgi-supuestos -Texto "UT02 · HTML y CSS. 2 supuestos de 90 minutos."
   ```
-  Opciones:
-  - `-SinDescomprimir`: deja solo el `.zip`.
-  - `-NoAbrir`: no abre el Explorador al terminar.
+  Con `-SinDescomprimir` deja solo el `.zip`.
 
-Mientras espera, muestra el estado y el tiempo que lleva. Al terminar, muestra el coste aproximado, los ficheros generados y el id de la sesión, por si quieres revisarla en platform.claude.com/sessions.
+Mientras espera, muestra el estado y el tiempo que lleva. Al terminar no abre ninguna ventana: escribe en la consola la ruta donde ha dejado el resultado, el coste aproximado, los ficheros generados y el id de la sesión, por si quieres revisarla en platform.claude.com/sessions.
 
 ## Si algo falla
 

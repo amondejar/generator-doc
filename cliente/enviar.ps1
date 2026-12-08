@@ -26,8 +26,7 @@ param(
   [string]$Plantilla,
   [string]$Texto,
   [switch]$Configurar,
-  [switch]$SinDescomprimir,
-  [switch]$NoAbrir
+  [switch]$SinDescomprimir
 )
 
 $ErrorActionPreference = 'Stop'
@@ -177,5 +176,6 @@ if ($t.costeUsd -ne $null) { Write-Host ("Coste aproximado: {0:N2} $" -f [double
 if ($t.mensaje) { Write-Host "Aviso: $($t.mensaje)" -ForegroundColor Yellow }
 Write-Host 'Ficheros:'
 $t.ficherosResultado | ForEach-Object { Write-Host "  $_" }
-Write-Host "Guardado en: $destino" -ForegroundColor Cyan
-if (-not $NoAbrir) { Invoke-Item $(if ($SinDescomprimir) { $SalidaBase } else { $destino }) }
+Write-Host ''
+Write-Host 'Resultado guardado en:' -ForegroundColor Cyan
+Write-Host "  $destino" -ForegroundColor Cyan
