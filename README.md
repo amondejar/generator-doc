@@ -51,6 +51,10 @@ En la Console (platform.claude.com) necesitas:
    3. Sube los PDF y demás documentos en «Documentación», sueltos o en un zip.
    4. Pulsa **Enviar trabajo**.
 
+## Sin navegador: enviar una carpeta desde Windows
+
+En `cliente/` tienes `enviar.ps1` y `enviar.cmd`. Arrastras una carpeta encima de `enviar.cmd` y el script la envía, espera al agente y descarga el resultado descomprimido en `<carpeta>\resultados\`. Los detalles están en `cliente/README.md`.
+
 ## Uso desde la página
 
 - **Clave de acceso:** la pides una sola vez en cada navegador. Queda una cookie segura durante 90 días, y **Salir** la borra. Si cambias `API_ACCESS_KEY` en Render, todas las sesiones caducan.
